@@ -248,6 +248,16 @@
      "depart": "06:00",
      "flying_minutes": 175,
      "options_seen": 7
+    },
+    {
+     "ts": "2026-12-03T22:03:00.429914+00:00",
+     "price": 548,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "06:00",
+     "flying_minutes": 175,
+     "options_seen": 7
     }
    ]
   },
@@ -512,6 +522,16 @@
     },
     {
      "ts": "2026-12-03T12:30:58.664771+00:00",
+     "price": 548,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "16:25",
+     "flying_minutes": 175,
+     "options_seen": 9
+    },
+    {
+     "ts": "2026-12-03T22:03:00.429914+00:00",
      "price": 548,
      "airlines": "Jetstar",
      "stops": 0,
@@ -823,6 +843,16 @@
     },
     {
      "ts": "2026-12-03T12:30:58.664771+00:00",
+     "price": 811,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "ADL–PER",
+     "depart": "12:05",
+     "flying_minutes": 195,
+     "options_seen": 7
+    },
+    {
+     "ts": "2026-12-03T22:03:00.429914+00:00",
      "price": 811,
      "airlines": "Jetstar",
      "stops": 0,
@@ -1302,6 +1332,16 @@
      "depart": "06:00",
      "flying_minutes": 175,
      "options_seen": 7
+    },
+    {
+     "ts": "2026-12-03T22:03:00.429914+00:00",
+     "price": 1359,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "06:00",
+     "flying_minutes": 175,
+     "options_seen": 7
     }
    ]
   },
@@ -1573,6 +1613,16 @@
      "depart": "16:25",
      "flying_minutes": 175,
      "options_seen": 9
+    },
+    {
+     "ts": "2026-12-03T22:03:00.429914+00:00",
+     "price": 1359,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "16:25",
+     "flying_minutes": 175,
+     "options_seen": 9
     }
    ]
   },
@@ -1807,6 +1857,16 @@
     },
     {
      "ts": "2026-12-03T12:30:58.664771+00:00",
+     "price": 1359,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "16:25",
+     "flying_minutes": 175,
+     "options_seen": 9
+    },
+    {
+     "ts": "2026-12-03T22:03:00.429914+00:00",
      "price": 1359,
      "airlines": "Jetstar",
      "stops": 0,
@@ -2068,6 +2128,16 @@
     },
     {
      "ts": "2026-12-03T12:30:58.664771+00:00",
+     "price": 811,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "ADL–PER",
+     "depart": "12:05",
+     "flying_minutes": 195,
+     "options_seen": 5
+    },
+    {
+     "ts": "2026-12-03T22:03:00.429914+00:00",
      "price": 811,
      "airlines": "Jetstar",
      "stops": 0,
@@ -5880,10 +5950,34 @@
     "BOG-PER 2027-01-21 / 2027-02-26: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
     "Stopped early: the first 4 searches found nothing."
    ]
+  },
+  {
+   "ts": "2026-12-03T22:03:00.429914+00:00",
+   "trip": "adl",
+   "searches": 8,
+   "ok": 7,
+   "empty": 1,
+   "failed": 0,
+   "errors": []
+  },
+  {
+   "ts": "2026-12-03T22:03:00.429914+00:00",
+   "trip": "bog",
+   "searches": 28,
+   "ok": 0,
+   "empty": 0,
+   "failed": 28,
+   "errors": [
+    "BOG-PER 2027-01-18 / 2027-02-16: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
+    "BOG-PER 2027-01-18 / 2027-02-23: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
+    "BOG-PER 2027-01-21 / 2027-02-19: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
+    "BOG-PER 2027-01-21 / 2027-02-26: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
+    "Stopped early: the first 4 searches found nothing."
+   ]
   }
  ],
  "last_checked": {
-  "adl": "2026-12-03T12:30:58.664771+00:00",
+  "adl": "2026-12-03T22:03:00.429914+00:00",
   "bog": "2026-12-02T05:18:24.646038+00:00"
  },
  "trip_started": {
@@ -5892,6 +5986,6 @@
  },
  "api_usage": {
   "2026-11": 196,
-  "2026-12": 106
+  "2026-12": 114
  }
 }
