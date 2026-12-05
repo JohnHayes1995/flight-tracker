@@ -6411,6 +6411,17 @@
     "BOG-PER 2027-01-21 / 2027-02-26: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
     "Stopped early: the first 4 searches found nothing."
    ]
+  },
+  {
+   "ts": "2026-12-05T00:03:44.319773+00:00",
+   "trip": "bog",
+   "searches": 0,
+   "ok": 0,
+   "empty": 0,
+   "failed": 0,
+   "errors": [
+    "Monthly limit of 240 searches reached"
+   ]
   }
  ],
  "last_checked": {
