@@ -358,6 +358,16 @@
      "depart": "06:00",
      "flying_minutes": 175,
      "options_seen": 7
+    },
+    {
+     "ts": "2026-12-09T22:24:49.012001+00:00",
+     "price": 548,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "06:00",
+     "flying_minutes": 175,
+     "options_seen": 7
     }
    ]
   },
@@ -772,6 +782,16 @@
     },
     {
      "ts": "2026-12-09T10:04:05.127363+00:00",
+     "price": 548,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "16:25",
+     "flying_minutes": 175,
+     "options_seen": 9
+    },
+    {
+     "ts": "2026-12-09T22:24:49.012001+00:00",
      "price": 548,
      "airlines": "Jetstar",
      "stops": 0,
@@ -1230,6 +1250,16 @@
      "depart": "12:05",
      "flying_minutes": 195,
      "options_seen": 7
+    },
+    {
+     "ts": "2026-12-09T22:24:49.012001+00:00",
+     "price": 811,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "ADL–PER",
+     "depart": "12:05",
+     "flying_minutes": 195,
+     "options_seen": 7
     }
    ]
   },
@@ -1554,6 +1584,16 @@
     },
     {
      "ts": "2026-12-09T05:48:42.242637+00:00",
+     "price": 1359,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "06:00",
+     "flying_minutes": 175,
+     "options_seen": 7
+    },
+    {
+     "ts": "2026-12-09T22:24:49.012001+00:00",
      "price": 1359,
      "airlines": "Jetstar",
      "stops": 0,
@@ -1942,6 +1982,16 @@
      "depart": "06:00",
      "flying_minutes": 175,
      "options_seen": 7
+    },
+    {
+     "ts": "2026-12-09T22:24:49.012001+00:00",
+     "price": 1359,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "06:00",
+     "flying_minutes": 175,
+     "options_seen": 7
     }
    ]
   },
@@ -2313,6 +2363,16 @@
      "depart": "16:25",
      "flying_minutes": 175,
      "options_seen": 9
+    },
+    {
+     "ts": "2026-12-09T22:24:49.012001+00:00",
+     "price": 1359,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "16:25",
+     "flying_minutes": 175,
+     "options_seen": 9
     }
    ]
   },
@@ -2657,6 +2717,16 @@
     },
     {
      "ts": "2026-12-09T05:48:42.242637+00:00",
+     "price": 1359,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "16:25",
+     "flying_minutes": 175,
+     "options_seen": 9
+    },
+    {
+     "ts": "2026-12-09T22:24:49.012001+00:00",
      "price": 1359,
      "airlines": "Jetstar",
      "stops": 0,
@@ -3048,6 +3118,16 @@
     },
     {
      "ts": "2026-12-09T05:48:42.242637+00:00",
+     "price": 811,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "ADL–PER",
+     "depart": "12:05",
+     "flying_minutes": 195,
+     "options_seen": 5
+    },
+    {
+     "ts": "2026-12-09T22:24:49.012001+00:00",
      "price": 811,
      "airlines": "Jetstar",
      "stops": 0,
@@ -8214,10 +8294,30 @@
    "errors": [
     "Monthly limit of 240 searches reached"
    ]
+  },
+  {
+   "ts": "2026-12-09T22:24:49.012001+00:00",
+   "trip": "adl",
+   "searches": 8,
+   "ok": 8,
+   "empty": 0,
+   "failed": 0,
+   "errors": []
+  },
+  {
+   "ts": "2026-12-09T22:24:49.012001+00:00",
+   "trip": "bog",
+   "searches": 0,
+   "ok": 0,
+   "empty": 0,
+   "failed": 0,
+   "errors": [
+    "Monthly limit of 240 searches reached"
+   ]
   }
  ],
  "last_checked": {
-  "adl": "2026-12-09T10:04:05.127363+00:00",
+  "adl": "2026-12-09T22:24:49.012001+00:00",
   "bog": "2026-12-02T05:18:24.646038+00:00"
  },
  "trip_started": {
