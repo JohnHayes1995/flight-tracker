@@ -7687,30 +7687,6 @@
  },
  "runs": [
   {
-   "ts": "2026-11-24T13:09:16.417013+00:00",
-   "trip": "adl",
-   "searches": 8,
-   "ok": 8,
-   "empty": 0,
-   "failed": 0,
-   "errors": []
-  },
-  {
-   "ts": "2026-11-24T13:09:16.417013+00:00",
-   "trip": "bog",
-   "searches": 28,
-   "ok": 0,
-   "empty": 0,
-   "failed": 28,
-   "errors": [
-    "BOG-PER 2027-01-18 / 2027-02-16: RuntimeError: results never appeared; page title 'Bogotá to Perth | Google Flights' (screenshot saved)",
-    "BOG-PER 2027-01-18 / 2027-02-23: RuntimeError: results never appeared; page title 'Bogotá to Perth | Google Flights' (screenshot saved)",
-    "BOG-PER 2027-01-21 / 2027-02-19: RuntimeError: results never appeared; page title 'Bogotá to Perth | Google Flights' (screenshot saved)",
-    "BOG-PER 2027-01-21 / 2027-02-26: RuntimeError: results never appeared; page title 'Bogotá to Perth | Google Flights' (screenshot saved)",
-    "Stopped early: the first 4 searches found nothing."
-   ]
-  },
-  {
    "ts": "2026-11-24T13:48:54.930944+00:00",
    "trip": "adl",
    "searches": 8,
@@ -10944,6 +10920,30 @@
   },
   {
    "ts": "2026-12-17T10:52:52.665950+00:00",
+   "trip": "bog",
+   "searches": 0,
+   "ok": 0,
+   "empty": 0,
+   "failed": 0,
+   "errors": [
+    "Monthly limit of 240 searches reached"
+   ]
+  },
+  {
+   "ts": "2026-12-17T11:49:31.633124+00:00",
+   "trip": "adl",
+   "searches": 8,
+   "ok": 0,
+   "empty": 2,
+   "failed": 6,
+   "errors": [
+    "PER-ADL 2027-03-17: RuntimeError: results data missing from page",
+    "ADL-PER 2027-03-22: RuntimeError: results data missing from page",
+    "Stopped early: the first 4 searches found nothing."
+   ]
+  },
+  {
+   "ts": "2026-12-17T11:49:31.633124+00:00",
    "trip": "bog",
    "searches": 0,
    "ok": 0,
