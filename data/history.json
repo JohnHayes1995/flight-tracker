@@ -7747,30 +7747,6 @@
  },
  "runs": [
   {
-   "ts": "2026-12-03T12:30:58.664771+00:00",
-   "trip": "adl",
-   "searches": 8,
-   "ok": 8,
-   "empty": 0,
-   "failed": 0,
-   "errors": []
-  },
-  {
-   "ts": "2026-12-03T12:30:58.664771+00:00",
-   "trip": "bog",
-   "searches": 28,
-   "ok": 0,
-   "empty": 0,
-   "failed": 28,
-   "errors": [
-    "BOG-PER 2027-01-18 / 2027-02-16: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "BOG-PER 2027-01-18 / 2027-02-23: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "BOG-PER 2027-01-21 / 2027-02-19: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "BOG-PER 2027-01-21 / 2027-02-26: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "Stopped early: the first 4 searches found nothing."
-   ]
-  },
-  {
    "ts": "2026-12-03T15:43:21.482246+00:00",
    "trip": "bog",
    "searches": 28,
@@ -11069,6 +11045,32 @@
   },
   {
    "ts": "2026-12-18T10:52:51.890760+00:00",
+   "trip": "bog",
+   "searches": 0,
+   "ok": 0,
+   "empty": 0,
+   "failed": 0,
+   "errors": [
+    "Monthly limit of 240 searches reached"
+   ]
+  },
+  {
+   "ts": "2026-12-18T11:50:16.272028+00:00",
+   "trip": "adl",
+   "searches": 8,
+   "ok": 0,
+   "empty": 0,
+   "failed": 8,
+   "errors": [
+    "PER-ADL 2027-03-17: RuntimeError: results data missing from page",
+    "PER-ADL 2027-03-18: RuntimeError: results data missing from page",
+    "ADL-PER 2027-03-21: RuntimeError: results data missing from page",
+    "ADL-PER 2027-03-22: RuntimeError: results data missing from page",
+    "Stopped early: the first 4 searches found nothing."
+   ]
+  },
+  {
+   "ts": "2026-12-18T11:50:16.272028+00:00",
    "trip": "bog",
    "searches": 0,
    "ok": 0,
