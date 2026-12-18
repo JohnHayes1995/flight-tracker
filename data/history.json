@@ -518,6 +518,16 @@
      "depart": "06:00",
      "flying_minutes": 175,
      "options_seen": 7
+    },
+    {
+     "ts": "2026-12-18T04:56:07.493150+00:00",
+     "price": 622,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "06:00",
+     "flying_minutes": 175,
+     "options_seen": 7
     }
    ]
   },
@@ -2244,6 +2254,16 @@
     },
     {
      "ts": "2026-12-17T19:47:15.557426+00:00",
+     "price": 1436,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "06:00",
+     "flying_minutes": 175,
+     "options_seen": 7
+    },
+    {
+     "ts": "2026-12-18T04:56:07.493150+00:00",
      "price": 1436,
      "airlines": "Jetstar",
      "stops": 0,
@@ -4408,6 +4428,16 @@
     },
     {
      "ts": "2026-12-17T19:47:15.557426+00:00",
+     "price": 814,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "ADL–PER",
+     "depart": "12:05",
+     "flying_minutes": 195,
+     "options_seen": 5
+    },
+    {
+     "ts": "2026-12-18T04:56:07.493150+00:00",
      "price": 814,
      "airlines": "Jetstar",
      "stops": 0,
@@ -7717,24 +7747,6 @@
  },
  "runs": [
   {
-   "ts": "2026-12-01T12:25:40.026041+00:00",
-   "trip": "adl",
-   "searches": 8,
-   "ok": 8,
-   "empty": 0,
-   "failed": 0,
-   "errors": []
-  },
-  {
-   "ts": "2026-12-01T22:06:13.628961+00:00",
-   "trip": "adl",
-   "searches": 8,
-   "ok": 8,
-   "empty": 0,
-   "failed": 0,
-   "errors": []
-  },
-  {
    "ts": "2026-12-02T05:18:24.646038+00:00",
    "trip": "adl",
    "searches": 8,
@@ -11043,10 +11055,32 @@
    "errors": [
     "Monthly limit of 240 searches reached"
    ]
+  },
+  {
+   "ts": "2026-12-18T04:56:07.493150+00:00",
+   "trip": "adl",
+   "searches": 8,
+   "ok": 3,
+   "empty": 4,
+   "failed": 1,
+   "errors": [
+    "PER-ADL 2027-03-18: RuntimeError: results data missing from page"
+   ]
+  },
+  {
+   "ts": "2026-12-18T04:56:07.493150+00:00",
+   "trip": "bog",
+   "searches": 0,
+   "ok": 0,
+   "empty": 0,
+   "failed": 0,
+   "errors": [
+    "Monthly limit of 240 searches reached"
+   ]
   }
  ],
  "last_checked": {
-  "adl": "2026-12-17T19:47:15.557426+00:00",
+  "adl": "2026-12-18T04:56:07.493150+00:00",
   "bog": "2026-12-02T05:18:24.646038+00:00"
  },
  "trip_started": {
