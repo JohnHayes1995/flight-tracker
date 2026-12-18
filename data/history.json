@@ -528,6 +528,16 @@
      "depart": "06:00",
      "flying_minutes": 175,
      "options_seen": 7
+    },
+    {
+     "ts": "2026-12-18T16:46:36.478721+00:00",
+     "price": 622,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "06:00",
+     "flying_minutes": 175,
+     "options_seen": 7
     }
    ]
   },
@@ -1760,6 +1770,16 @@
      "depart": "12:05",
      "flying_minutes": 195,
      "options_seen": 7
+    },
+    {
+     "ts": "2026-12-18T16:46:36.478721+00:00",
+     "price": 735,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "ADL–PER",
+     "depart": "12:05",
+     "flying_minutes": 195,
+     "options_seen": 7
     }
    ]
   },
@@ -2812,6 +2832,16 @@
      "depart": "06:00",
      "flying_minutes": 175,
      "options_seen": 7
+    },
+    {
+     "ts": "2026-12-18T16:46:36.478721+00:00",
+     "price": 1356,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "06:00",
+     "flying_minutes": 175,
+     "options_seen": 7
     }
    ]
   },
@@ -3827,6 +3857,16 @@
     },
     {
      "ts": "2026-12-16T22:44:35.000309+00:00",
+     "price": 1356,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "16:25",
+     "flying_minutes": 175,
+     "options_seen": 9
+    },
+    {
+     "ts": "2026-12-18T16:46:36.478721+00:00",
      "price": 1356,
      "airlines": "Jetstar",
      "stops": 0,
@@ -7747,36 +7787,6 @@
  },
  "runs": [
   {
-   "ts": "2026-12-04T04:29:48.996936+00:00",
-   "trip": "bog",
-   "searches": 28,
-   "ok": 0,
-   "empty": 0,
-   "failed": 28,
-   "errors": [
-    "BOG-PER 2027-01-18 / 2027-02-16: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "BOG-PER 2027-01-18 / 2027-02-23: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "BOG-PER 2027-01-21 / 2027-02-19: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "BOG-PER 2027-01-21 / 2027-02-26: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "Stopped early: the first 4 searches found nothing."
-   ]
-  },
-  {
-   "ts": "2026-12-04T06:13:14.538795+00:00",
-   "trip": "bog",
-   "searches": 28,
-   "ok": 0,
-   "empty": 0,
-   "failed": 28,
-   "errors": [
-    "BOG-PER 2027-01-18 / 2027-02-16: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "BOG-PER 2027-01-18 / 2027-02-23: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "BOG-PER 2027-01-21 / 2027-02-19: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "BOG-PER 2027-01-21 / 2027-02-26: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "Stopped early: the first 4 searches found nothing."
-   ]
-  },
-  {
    "ts": "2026-12-04T07:41:33.624803+00:00",
    "trip": "bog",
    "searches": 28,
@@ -11060,10 +11070,33 @@
    "errors": [
     "Monthly limit of 240 searches reached"
    ]
+  },
+  {
+   "ts": "2026-12-18T16:46:36.478721+00:00",
+   "trip": "adl",
+   "searches": 8,
+   "ok": 4,
+   "empty": 2,
+   "failed": 2,
+   "errors": [
+    "ADL-PER 2027-03-21: RuntimeError: results data missing from page",
+    "PER-ADL 2027-03-17 / 2027-03-21: RuntimeError: results data missing from page"
+   ]
+  },
+  {
+   "ts": "2026-12-18T16:46:36.478721+00:00",
+   "trip": "bog",
+   "searches": 0,
+   "ok": 0,
+   "empty": 0,
+   "failed": 0,
+   "errors": [
+    "Monthly limit of 240 searches reached"
+   ]
   }
  ],
  "last_checked": {
-  "adl": "2026-12-18T04:56:07.493150+00:00",
+  "adl": "2026-12-18T16:46:36.478721+00:00",
   "bog": "2026-12-02T05:18:24.646038+00:00"
  },
  "trip_started": {
