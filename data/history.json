@@ -7797,21 +7797,6 @@
  },
  "runs": [
   {
-   "ts": "2026-12-04T22:00:16.681621+00:00",
-   "trip": "bog",
-   "searches": 14,
-   "ok": 0,
-   "empty": 0,
-   "failed": 14,
-   "errors": [
-    "BOG-PER 2027-01-18 / 2027-02-16: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "BOG-PER 2027-01-18 / 2027-02-23: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "BOG-PER 2027-01-21 / 2027-02-19: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "BOG-PER 2027-01-21 / 2027-02-26: RuntimeError: SerpApi HTTP 429: {\n  \"error\": \"Your account has run out of searches.\"\n}",
-    "Stopped early: the first 4 searches found nothing."
-   ]
-  },
-  {
    "ts": "2026-12-04T23:04:41.319777+00:00",
    "trip": "bog",
    "searches": 6,
@@ -11059,6 +11044,17 @@
   },
   {
    "ts": "2026-12-19T01:59:13.074084+00:00",
+   "trip": "bog",
+   "searches": 0,
+   "ok": 0,
+   "empty": 0,
+   "failed": 0,
+   "errors": [
+    "Monthly limit of 240 searches reached"
+   ]
+  },
+  {
+   "ts": "2026-12-19T02:52:16.187339+00:00",
    "trip": "bog",
    "searches": 0,
    "ok": 0,
