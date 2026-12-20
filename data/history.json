@@ -1129,6 +1129,16 @@
      "depart": "16:25",
      "flying_minutes": 175,
      "options_seen": 9
+    },
+    {
+     "ts": "2026-12-20T05:44:45.442227+00:00",
+     "price": 622,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "16:25",
+     "flying_minutes": 175,
+     "options_seen": 9
     }
    ]
   },
@@ -1783,6 +1793,16 @@
     },
     {
      "ts": "2026-12-19T04:50:02.094401+00:00",
+     "price": 735,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "ADL–PER",
+     "depart": "12:05",
+     "flying_minutes": 195,
+     "options_seen": 7
+    },
+    {
+     "ts": "2026-12-20T05:44:45.442227+00:00",
      "price": 735,
      "airlines": "Jetstar",
      "stops": 0,
@@ -2845,6 +2865,16 @@
     },
     {
      "ts": "2026-12-18T16:46:36.478721+00:00",
+     "price": 1356,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "06:00",
+     "flying_minutes": 175,
+     "options_seen": 7
+    },
+    {
+     "ts": "2026-12-20T05:44:45.442227+00:00",
      "price": 1356,
      "airlines": "Jetstar",
      "stops": 0,
@@ -4518,6 +4548,16 @@
     },
     {
      "ts": "2026-12-19T12:55:35.721361+00:00",
+     "price": 735,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "ADL–PER",
+     "depart": "12:05",
+     "flying_minutes": 195,
+     "options_seen": 5
+    },
+    {
+     "ts": "2026-12-20T05:44:45.442227+00:00",
      "price": 735,
      "airlines": "Jetstar",
      "stops": 0,
@@ -7827,28 +7867,6 @@
  },
  "runs": [
   {
-   "ts": "2026-12-06T13:11:40.926525+00:00",
-   "trip": "bog",
-   "searches": 0,
-   "ok": 0,
-   "empty": 0,
-   "failed": 0,
-   "errors": [
-    "Monthly limit of 240 searches reached"
-   ]
-  },
-  {
-   "ts": "2026-12-06T14:13:21.047338+00:00",
-   "trip": "bog",
-   "searches": 0,
-   "ok": 0,
-   "empty": 0,
-   "failed": 0,
-   "errors": [
-    "Monthly limit of 240 searches reached"
-   ]
-  },
-  {
    "ts": "2026-12-06T14:59:58.511633+00:00",
    "trip": "bog",
    "searches": 0,
@@ -11099,10 +11117,32 @@
    "errors": [
     "Monthly limit of 240 searches reached"
    ]
+  },
+  {
+   "ts": "2026-12-20T05:44:45.442227+00:00",
+   "trip": "adl",
+   "searches": 8,
+   "ok": 4,
+   "empty": 3,
+   "failed": 1,
+   "errors": [
+    "PER-ADL 2027-03-18 / 2027-03-21: RuntimeError: results data missing from page"
+   ]
+  },
+  {
+   "ts": "2026-12-20T05:44:45.442227+00:00",
+   "trip": "bog",
+   "searches": 0,
+   "ok": 0,
+   "empty": 0,
+   "failed": 0,
+   "errors": [
+    "Monthly limit of 240 searches reached"
+   ]
   }
  ],
  "last_checked": {
-  "adl": "2026-12-19T12:55:35.721361+00:00",
+  "adl": "2026-12-20T05:44:45.442227+00:00",
   "bog": "2026-12-02T05:18:24.646038+00:00"
  },
  "trip_started": {
