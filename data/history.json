@@ -7967,28 +7967,6 @@
  },
  "runs": [
   {
-   "ts": "2026-12-10T06:58:55.650278+00:00",
-   "trip": "bog",
-   "searches": 0,
-   "ok": 0,
-   "empty": 0,
-   "failed": 0,
-   "errors": [
-    "Monthly limit of 240 searches reached"
-   ]
-  },
-  {
-   "ts": "2026-12-10T09:23:31.376507+00:00",
-   "trip": "bog",
-   "searches": 0,
-   "ok": 0,
-   "empty": 0,
-   "failed": 0,
-   "errors": [
-    "Monthly limit of 240 searches reached"
-   ]
-  },
-  {
    "ts": "2026-12-10T11:55:19.986938+00:00",
    "trip": "adl",
    "searches": 8,
@@ -11249,6 +11227,29 @@
   },
   {
    "ts": "2026-12-22T03:58:17.372224+00:00",
+   "trip": "bog",
+   "searches": 0,
+   "ok": 0,
+   "empty": 0,
+   "failed": 0,
+   "errors": [
+    "Monthly limit of 240 searches reached"
+   ]
+  },
+  {
+   "ts": "2026-12-22T04:59:17.903718+00:00",
+   "trip": "adl",
+   "searches": 8,
+   "ok": 0,
+   "empty": 3,
+   "failed": 5,
+   "errors": [
+    "ADL-PER 2027-03-22: RuntimeError: results data missing from page",
+    "Stopped early: the first 4 searches found nothing."
+   ]
+  },
+  {
+   "ts": "2026-12-22T04:59:17.903718+00:00",
    "trip": "bog",
    "searches": 0,
    "ok": 0,
