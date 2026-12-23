@@ -8017,28 +8017,6 @@
  },
  "runs": [
   {
-   "ts": "2026-12-14T22:21:12.572466+00:00",
-   "trip": "bog",
-   "searches": 0,
-   "ok": 0,
-   "empty": 0,
-   "failed": 0,
-   "errors": [
-    "Monthly limit of 240 searches reached"
-   ]
-  },
-  {
-   "ts": "2026-12-15T00:22:42.226595+00:00",
-   "trip": "bog",
-   "searches": 0,
-   "ok": 0,
-   "empty": 0,
-   "failed": 0,
-   "errors": [
-    "Monthly limit of 240 searches reached"
-   ]
-  },
-  {
    "ts": "2026-12-15T02:54:56.199767+00:00",
    "trip": "bog",
    "searches": 0,
@@ -11320,6 +11298,28 @@
   },
   {
    "ts": "2026-12-23T21:48:59.851248+00:00",
+   "trip": "bog",
+   "searches": 0,
+   "ok": 0,
+   "empty": 0,
+   "failed": 0,
+   "errors": [
+    "Monthly limit of 240 searches reached"
+   ]
+  },
+  {
+   "ts": "2026-12-23T22:49:18.137688+00:00",
+   "trip": "adl",
+   "searches": 8,
+   "ok": 0,
+   "empty": 4,
+   "failed": 4,
+   "errors": [
+    "Stopped early: the first 4 searches found nothing."
+   ]
+  },
+  {
+   "ts": "2026-12-23T22:49:18.137688+00:00",
    "trip": "bog",
    "searches": 0,
    "ok": 0,
