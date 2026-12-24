@@ -8078,17 +8078,6 @@
  "runs": [
   {
    "ts": "2026-12-16T04:53:40.622015+00:00",
-   "trip": "adl",
-   "searches": 8,
-   "ok": 7,
-   "empty": 0,
-   "failed": 1,
-   "errors": [
-    "PER-ADL 2027-03-17 / 2027-03-21: RuntimeError: results data missing from page"
-   ]
-  },
-  {
-   "ts": "2026-12-16T04:53:40.622015+00:00",
    "trip": "bog",
    "searches": 0,
    "ok": 0,
@@ -11386,6 +11375,17 @@
   },
   {
    "ts": "2026-12-24T10:59:01.175960+00:00",
+   "trip": "bog",
+   "searches": 0,
+   "ok": 0,
+   "empty": 0,
+   "failed": 0,
+   "errors": [
+    "Monthly limit of 240 searches reached"
+   ]
+  },
+  {
+   "ts": "2026-12-24T11:53:30.504161+00:00",
    "trip": "bog",
    "searches": 0,
    "ok": 0,
