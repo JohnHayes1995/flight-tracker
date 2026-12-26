@@ -1209,6 +1209,16 @@
      "depart": "16:25",
      "flying_minutes": 175,
      "options_seen": 9
+    },
+    {
+     "ts": "2026-12-26T20:53:32.844650+00:00",
+     "price": 622,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "16:25",
+     "flying_minutes": 175,
+     "options_seen": 9
     }
    ]
   },
@@ -4128,6 +4138,16 @@
     {
      "ts": "2026-12-25T08:59:55.299040+00:00",
      "price": 1356,
+     "airlines": "Jetstar",
+     "stops": 0,
+     "route": "PER–ADL",
+     "depart": "16:25",
+     "flying_minutes": 175,
+     "options_seen": 9
+    },
+    {
+     "ts": "2026-12-26T20:53:32.844650+00:00",
+     "price": 1299,
      "airlines": "Jetstar",
      "stops": 0,
      "route": "PER–ADL",
@@ -8127,28 +8147,6 @@
  },
  "runs": [
   {
-   "ts": "2026-12-16T21:49:46.213795+00:00",
-   "trip": "bog",
-   "searches": 0,
-   "ok": 0,
-   "empty": 0,
-   "failed": 0,
-   "errors": [
-    "Monthly limit of 240 searches reached"
-   ]
-  },
-  {
-   "ts": "2026-12-16T22:44:35.000309+00:00",
-   "trip": "adl",
-   "searches": 8,
-   "ok": 5,
-   "empty": 2,
-   "failed": 1,
-   "errors": [
-    "PER-ADL 2027-03-17 / 2027-03-21: RuntimeError: results data missing from page"
-   ]
-  },
-  {
    "ts": "2026-12-16T22:44:35.000309+00:00",
    "trip": "bog",
    "searches": 0,
@@ -11443,10 +11441,32 @@
    "errors": [
     "Monthly limit of 240 searches reached"
    ]
+  },
+  {
+   "ts": "2026-12-26T20:53:32.844650+00:00",
+   "trip": "adl",
+   "searches": 8,
+   "ok": 2,
+   "empty": 5,
+   "failed": 1,
+   "errors": [
+    "PER-ADL 2027-03-18 / 2027-03-21: RuntimeError: results data missing from page"
+   ]
+  },
+  {
+   "ts": "2026-12-26T20:53:32.844650+00:00",
+   "trip": "bog",
+   "searches": 0,
+   "ok": 0,
+   "empty": 0,
+   "failed": 0,
+   "errors": [
+    "Monthly limit of 240 searches reached"
+   ]
   }
  ],
  "last_checked": {
-  "adl": "2026-12-25T08:59:55.299040+00:00",
+  "adl": "2026-12-26T20:53:32.844650+00:00",
   "bog": "2026-12-02T05:18:24.646038+00:00"
  },
  "trip_started": {
