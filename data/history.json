@@ -1910,6 +1910,16 @@
      "depart": "12:05",
      "flying_minutes": 195,
      "options_seen": 7
+    },
+    {
+     "ts": "2026-12-28T06:30:45.001174+00:00",
+     "price": 675,
+     "airlines": "Virgin Australia",
+     "stops": 0,
+     "route": "ADL–PER",
+     "depart": "13:20",
+     "flying_minutes": 200,
+     "options_seen": 7
     }
    ]
   },
@@ -8147,28 +8157,6 @@
  },
  "runs": [
   {
-   "ts": "2026-12-17T08:09:48.375140+00:00",
-   "trip": "bog",
-   "searches": 0,
-   "ok": 0,
-   "empty": 0,
-   "failed": 0,
-   "errors": [
-    "Monthly limit of 240 searches reached"
-   ]
-  },
-  {
-   "ts": "2026-12-17T08:59:37.429357+00:00",
-   "trip": "bog",
-   "searches": 0,
-   "ok": 0,
-   "empty": 0,
-   "failed": 0,
-   "errors": [
-    "Monthly limit of 240 searches reached"
-   ]
-  },
-  {
    "ts": "2026-12-17T09:56:40.163375+00:00",
    "trip": "bog",
    "searches": 0,
@@ -11465,10 +11453,33 @@
    "errors": [
     "Monthly limit of 240 searches reached"
    ]
+  },
+  {
+   "ts": "2026-12-28T06:30:45.001174+00:00",
+   "trip": "adl",
+   "searches": 8,
+   "ok": 1,
+   "empty": 5,
+   "failed": 2,
+   "errors": [
+    "PER-ADL 2027-03-18: RuntimeError: results data missing from page",
+    "PER-ADL 2027-03-18 / 2027-03-22: RuntimeError: results data missing from page"
+   ]
+  },
+  {
+   "ts": "2026-12-28T06:30:45.001174+00:00",
+   "trip": "bog",
+   "searches": 0,
+   "ok": 0,
+   "empty": 0,
+   "failed": 0,
+   "errors": [
+    "Monthly limit of 240 searches reached"
+   ]
   }
  ],
  "last_checked": {
-  "adl": "2026-12-26T20:53:32.844650+00:00",
+  "adl": "2026-12-28T06:30:45.001174+00:00",
   "bog": "2026-12-02T05:18:24.646038+00:00"
  },
  "trip_started": {
