@@ -4998,6 +4998,18 @@
      "options_seen": 8,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7961,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "22:35",
+     "flying_minutes": 1870,
+     "options_seen": 8,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -5138,6 +5150,18 @@
      "route": "BOG–SCL–SYD–PER",
      "depart": "23:10",
      "flying_minutes": 2015,
+     "options_seen": 8,
+     "google_level": null,
+     "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7961,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "22:35",
+     "flying_minutes": 1870,
      "options_seen": 8,
      "google_level": null,
      "google_typical": null
@@ -5284,6 +5308,18 @@
      "options_seen": 4,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7961,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "22:35",
+     "flying_minutes": 1870,
+     "options_seen": 5,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -5419,6 +5455,18 @@
     {
      "ts": "2027-01-01T08:18:24.161952+00:00",
      "price": 7950,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "22:35",
+     "flying_minutes": 1870,
+     "options_seen": 4,
+     "google_level": null,
+     "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7961,
      "airlines": "Iberia, Qatar Airways",
      "stops": 2,
      "route": "BOG–MAD–DOH–PER",
@@ -5570,6 +5618,18 @@
      "options_seen": 7,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7961,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "18:15",
+     "flying_minutes": 2130,
+     "options_seen": 7,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -5711,6 +5771,18 @@
      "depart": "18:15",
      "flying_minutes": 2130,
      "options_seen": 7,
+     "google_level": null,
+     "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 6099,
+     "airlines": "LATAM, Qantas",
+     "stops": 2,
+     "route": "BOG–SCL–MEL–PER",
+     "depart": "08:15",
+     "flying_minutes": 2160,
+     "options_seen": 8,
      "google_level": null,
      "google_typical": null
     }
@@ -5856,6 +5928,18 @@
      "options_seen": 8,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 6692,
+     "airlines": "LATAM, Qantas",
+     "stops": 2,
+     "route": "BOG–SCL–SYD–PER",
+     "depart": "13:15",
+     "flying_minutes": 2055,
+     "options_seen": 6,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -5996,6 +6080,18 @@
      "route": "BOG–SCL–SYD–PER",
      "depart": "23:10",
      "flying_minutes": 2015,
+     "options_seen": 8,
+     "google_level": null,
+     "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 6639,
+     "airlines": "LATAM, Qantas",
+     "stops": 2,
+     "route": "BOG–SCL–SYD–PER",
+     "depart": "13:15",
+     "flying_minutes": 2055,
      "options_seen": 8,
      "google_level": null,
      "google_typical": null
@@ -6142,6 +6238,18 @@
      "options_seen": 6,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 6146,
+     "airlines": "LATAM, Qantas",
+     "stops": 2,
+     "route": "BOG–SCL–SYD–PER",
+     "depart": "13:15",
+     "flying_minutes": 2055,
+     "options_seen": 6,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -6285,6 +6393,18 @@
      "options_seen": 8,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7769,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "22:35",
+     "flying_minutes": 1870,
+     "options_seen": 6,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -6420,6 +6540,18 @@
     {
      "ts": "2027-01-01T08:18:24.161952+00:00",
      "price": 7683,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "18:15",
+     "flying_minutes": 2130,
+     "options_seen": 7,
+     "google_level": null,
+     "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7693,
      "airlines": "Iberia, Qatar Airways",
      "stops": 2,
      "route": "BOG–MAD–DOH–PER",
@@ -6571,6 +6703,18 @@
      "options_seen": 7,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7693,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "18:15",
+     "flying_minutes": 2130,
+     "options_seen": 7,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -6712,6 +6856,18 @@
      "depart": "18:15",
      "flying_minutes": 2130,
      "options_seen": 6,
+     "google_level": null,
+     "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 8062,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "22:35",
+     "flying_minutes": 1870,
+     "options_seen": 4,
      "google_level": null,
      "google_typical": null
     }
@@ -6857,6 +7013,18 @@
      "options_seen": 7,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7628,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "18:15",
+     "flying_minutes": 2130,
+     "options_seen": 6,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -7000,6 +7168,18 @@
      "options_seen": 7,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 5241,
+     "airlines": "LATAM, Qantas",
+     "stops": 2,
+     "route": "BOG–SCL–SYD–PER",
+     "depart": "13:15",
+     "flying_minutes": 2055,
+     "options_seen": 6,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -7135,6 +7315,18 @@
     {
      "ts": "2027-01-01T08:18:24.161952+00:00",
      "price": 5264,
+     "airlines": "LATAM, Qantas",
+     "stops": 2,
+     "route": "BOG–SCL–SYD–PER",
+     "depart": "13:15",
+     "flying_minutes": 2055,
+     "options_seen": 5,
+     "google_level": null,
+     "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 5230,
      "airlines": "LATAM, Qantas",
      "stops": 2,
      "route": "BOG–SCL–SYD–PER",
@@ -7286,6 +7478,18 @@
      "options_seen": 6,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7628,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "18:15",
+     "flying_minutes": 2130,
+     "options_seen": 6,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -7409,6 +7613,18 @@
     {
      "ts": "2027-01-01T08:18:24.161952+00:00",
      "price": 7617,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "18:15",
+     "flying_minutes": 2130,
+     "options_seen": 4,
+     "google_level": null,
+     "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7628,
      "airlines": "Iberia, Qatar Airways",
      "stops": 2,
      "route": "BOG–MAD–DOH–PER",
@@ -7560,6 +7776,18 @@
      "options_seen": 4,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7628,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "18:15",
+     "flying_minutes": 2130,
+     "options_seen": 4,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -7701,6 +7929,18 @@
      "depart": "18:15",
      "flying_minutes": 2130,
      "options_seen": 4,
+     "google_level": null,
+     "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7628,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "18:15",
+     "flying_minutes": 2130,
+     "options_seen": 5,
      "google_level": null,
      "google_typical": null
     }
@@ -7846,6 +8086,18 @@
      "options_seen": 6,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 6162,
+     "airlines": "LATAM, Qantas",
+     "stops": 2,
+     "route": "BOG–SCL–MEL–PER",
+     "depart": "13:15",
+     "flying_minutes": 1905,
+     "options_seen": 6,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -7981,6 +8233,18 @@
     {
      "ts": "2027-01-01T08:18:24.161952+00:00",
      "price": 7617,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "18:15",
+     "flying_minutes": 2130,
+     "options_seen": 7,
+     "google_level": null,
+     "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7628,
      "airlines": "Iberia, Qatar Airways",
      "stops": 2,
      "route": "BOG–MAD–DOH–PER",
@@ -8132,6 +8396,18 @@
      "options_seen": 7,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 5032,
+     "airlines": "LATAM, Qantas",
+     "stops": 2,
+     "route": "BOG–SCL–SYD–PER",
+     "depart": "23:10",
+     "flying_minutes": 2095,
+     "options_seen": 8,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -8267,6 +8543,18 @@
     {
      "ts": "2027-01-01T08:18:24.161952+00:00",
      "price": 5947,
+     "airlines": "LATAM, Qantas",
+     "stops": 2,
+     "route": "BOG–SCL–SYD–PER",
+     "depart": "23:10",
+     "flying_minutes": 2095,
+     "options_seen": 7,
+     "google_level": null,
+     "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 5956,
      "airlines": "LATAM, Qantas",
      "stops": 2,
      "route": "BOG–SCL–SYD–PER",
@@ -8418,6 +8706,18 @@
      "options_seen": 5,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7628,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "18:15",
+     "flying_minutes": 2130,
+     "options_seen": 5,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -8561,6 +8861,18 @@
      "options_seen": 5,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7628,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "18:15",
+     "flying_minutes": 2130,
+     "options_seen": 5,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   },
@@ -8684,6 +8996,18 @@
     {
      "ts": "2027-01-01T08:18:24.161952+00:00",
      "price": 7617,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "22:35",
+     "flying_minutes": 1870,
+     "options_seen": 6,
+     "google_level": null,
+     "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7693,
      "airlines": "Iberia, Qatar Airways",
      "stops": 2,
      "route": "BOG–MAD–DOH–PER",
@@ -8823,33 +9147,23 @@
      "options_seen": 7,
      "google_level": null,
      "google_typical": null
+    },
+    {
+     "ts": "2027-01-02T06:12:12.722676+00:00",
+     "price": 7693,
+     "airlines": "Iberia, Qatar Airways",
+     "stops": 2,
+     "route": "BOG–MAD–DOH–PER",
+     "depart": "22:35",
+     "flying_minutes": 1870,
+     "options_seen": 6,
+     "google_level": null,
+     "google_typical": null
     }
    ]
   }
  },
  "runs": [
-  {
-   "ts": "2026-12-18T01:07:49.755689+00:00",
-   "trip": "bog",
-   "searches": 0,
-   "ok": 0,
-   "empty": 0,
-   "failed": 0,
-   "errors": [
-    "Monthly limit of 240 searches reached"
-   ]
-  },
-  {
-   "ts": "2026-12-18T01:59:20.404755+00:00",
-   "trip": "adl",
-   "searches": 8,
-   "ok": 0,
-   "empty": 4,
-   "failed": 4,
-   "errors": [
-    "Stopped early: the first 4 searches found nothing."
-   ]
-  },
   {
    "ts": "2026-12-18T01:59:20.404755+00:00",
    "trip": "bog",
@@ -12140,11 +12454,31 @@
    "errors": [
     "Stopped early: the first 4 searches found nothing."
    ]
+  },
+  {
+   "ts": "2027-01-02T06:12:12.722676+00:00",
+   "trip": "adl",
+   "searches": 8,
+   "ok": 0,
+   "empty": 4,
+   "failed": 4,
+   "errors": [
+    "Stopped early: the first 4 searches found nothing."
+   ]
+  },
+  {
+   "ts": "2027-01-02T06:12:12.722676+00:00",
+   "trip": "bog",
+   "searches": 28,
+   "ok": 28,
+   "empty": 0,
+   "failed": 0,
+   "errors": []
   }
  ],
  "last_checked": {
   "adl": "2026-12-28T06:30:45.001174+00:00",
-  "bog": "2027-01-01T08:18:24.161952+00:00"
+  "bog": "2027-01-02T06:12:12.722676+00:00"
  },
  "trip_started": {
   "adl": "2026-11-24T12:37:00.414026+00:00",
@@ -12153,6 +12487,6 @@
  "api_usage": {
   "2026-11": 196,
   "2026-12": 242,
-  "2027-01": 56
+  "2027-01": 84
  }
 }
